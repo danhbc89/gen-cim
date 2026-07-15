@@ -1,0 +1,67 @@
+# ─────────────────────────────────────────────────────────────
+#  Gen-CIM — .gitignore
+# ─────────────────────────────────────────────────────────────
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.ipynb_checkpoints/
+
+# ── Virtual environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+conda-env/
+
+# ── Datasets (download via scripts/download_data.py) ─────────
+data/
+!data/README*
+*.pt
+*.npz
+*.pkl
+*.gz
+
+# ── Model checkpoints & experiment outputs ───────────────────
+experiments/checkpoints/
+experiments/results/
+*.ckpt
+*.pth
+
+# ── Container / cache files (never commit) ───────────────────
+*.sif
+mc_cache*/
+*.cache
+
+# ── Experiment tracking ──────────────────────────────────────
+wandb/
+
+# ── IDE / OS ─────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── LaTeX build artifacts (paper) ────────────────────────────
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fdb_latexmk
+*.fls
+
+# ── Paper / manuscript sources (kept separate from code) ─────
+GIM/
+
+# ── Local agent / editor state ───────────────────────────────
+.claude/
