@@ -60,6 +60,12 @@ The experimental evaluation covers:
 
 For the reported experiments, Gen-CIM results are averaged over three independent random seeds (42, 43, and 44), whereas each baseline is evaluated once using random seed 42. Monte Carlo evaluation uses 10,000 simulations unless otherwise specified.
 
+## Data
+
+The experiments use the real-world benchmark graphs and the synthetic LFR configurations described in the paper, under the same preprocessing and community-partition settings reported there.
+
+Datasets are not included in this repository. They are available from the authors upon request.
+
 ## Implementation Notes
 
 The released implementation should be interpreted according to its actual training behavior.
@@ -79,7 +85,6 @@ The reported experimental results should be interpreted using the corresponding 
 ## Citation
 
 If you use Gen-CIM in your research, please cite the corresponding paper once its publication details are finalized.
-## Citation
 
 ```bibtex
 @article{gencim,
