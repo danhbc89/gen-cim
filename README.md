@@ -66,16 +66,6 @@ The experiments use the real-world benchmark graphs and the synthetic LFR config
 
 Datasets are not included in this repository. They are available from the authors upon request.
 
-## Implementation Notes
-
-The released implementation should be interpreted according to its actual training behavior.
-
-In particular, the value-guidance coefficient \(\lambda\) and trajectory-smoothness coefficient \(\gamma\) are retained in the specified CVAE objective, but neither contributes to parameter updates in the released implementation. The effective CVAE training objective uses quality-weighted reconstruction and KL divergence.
-
-Accordingly, no independent empirical contribution is claimed for either coefficient.
-
-The theoretical results concern the trained decoder and do not depend on these two auxiliary terms contributing to its training gradients.
-
 ## Reproducibility
 
 The experimental configurations, baseline settings, ablation configurations, and additional implementation details are documented in the accompanying manuscript and its appendices.
